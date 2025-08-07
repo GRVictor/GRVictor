@@ -1,12 +1,13 @@
-# 🎶 Crafting Code with Passion 🎨
+# Code that Connects, Creativity that Builds
 
-👋 Hi, I'm **Victor Garcia**, a passionate Software Engineer with a strong focus on **Front-End Development** and a special love for **React**. 
+Hi, I'm **Victor Garcia**, a passionate Software Engineer with a strong focus on **Full-Stack Development** and currently immersed in the world of **Angular**.
 
-❤️ **My greatest inspiration** comes from the love of my life, who brings joy and purpose to my daily life. And, of course, music is a huge part of my journey, it fuels my creativity and shapes the way I solve problems.
+**My greatest inspiration** comes from the love of my life, who brings joy and purpose to my daily life. And, of course, music is a huge part of my journey, it fuels my creativity and shapes the way I solve problems.
 
-💻 For me, **programming is more than just code**. It’s a creative process, much like painting or composing music. Every line of code is a new note, every project a new masterpiece waiting to be completed.
+For me, **programming is a creative process**, not just a technical task. Music is a part of who I am, one of my greatest passions, and the reason I’m drawn to the world of ideas and creative expression, even if I don’t see myself as a “creative” person.
 
-# 💻 Tech Stack:
+
+Tech Stack:
 ### Frameworks:
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
 
