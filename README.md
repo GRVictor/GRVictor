@@ -1,10 +1,10 @@
-# Code that Connects, Creativity that Builds
+# console.log('Allow me to introduce myself');
 
-Hi, I'm **Victor Garcia**, a passionate Software Engineer with a strong focus on **Full-Stack Development** and currently immersed in the world of **Angular**.
+Hello, my name is **Victor García**, and I'm a systems engineer with strong focus on **full-stack development**. Currently, I'm working with Angular + Laravel + MySQL stack.
 
-**My greatest inspiration** comes from the love of my life, who brings joy and purpose to my daily life. And, of course, music is a huge part of my journey, it fuels my creativity and shapes the way I solve problems.
+My greatest source of inspiration is the love of my life, with whom I have the privilege of sharing my life and all its beauty. Music is a huge source of inspiration, it helps me stimulate my creativity and keep my mind calm.
 
-For me, **programming is a creative process**, not just a technical task. Music is a part of who I am, one of my greatest passions, and the reason I’m drawn to the world of ideas and creative expression, even if I don’t see myself as a “creative” person.
+For me, programming isn't a rigid, repetitive, or boring process. In fact, if you look at it from the right perspective, it's a process full of creativity. That's how I choose to view programming, like a painter with their oil paints or a guitarist with their sheet music. We are in our IDEs, thinking and creating.
 
 
 Tech Stack:
