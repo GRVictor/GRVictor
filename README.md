@@ -23,4 +23,4 @@ Tech Stack:
 
 # 🎧 Songs I've Recently Listened to on Spotify:
 Here are some tracks that have been keeping me inspired: <br> <br>
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=12169094240)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=12169094240&count=9&width=600&logo=0&username=off&footer=wave&accent_color=ffffff&logo_color=ffffff)
