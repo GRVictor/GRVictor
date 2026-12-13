@@ -13,8 +13,8 @@ My partner inspires me, and music clears my head. I approach code the way a guit
 ## Selected work
 
 <p align="center">
-  <a href="https://monsync.com.mx/"><img src="./media/monsync.webp" width="32%" alt="Monsync · Point of sale and inventory that can work offline"></a>
-  <a href="https://www.jorial.com.mx/"><img src="./media/jorial.webp" width="32%" alt="JORIAL · Industrial packaging catalog with online quote requests"></a>
+  <a href="https://monsync.com.mx/"><img src="./media/monsync-site.webp" width="32%" alt="Monsync · New website for an offline-capable point of sale and inventory app"></a>
+  <a href="https://www.jorial.com.mx/"><img src="./media/jorial-site.webp" width="32%" alt="JORIAL · New website for an industrial packaging catalog with online quote requests"></a>
   <a href="https://codestrokes.tech/proyectos/parmex"><img src="./media/parmex.webp" width="32%" alt="PARMEX · Confidential reporting prototype, second place at the 2026 Datatón Anticorrupción"></a>
 </p>
 
