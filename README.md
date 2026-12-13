@@ -24,11 +24,11 @@ My partner inspires me, and music clears my head. I approach code the way a guit
 
 **Web & cross-platform**
 
-![TypeScript, React, Next.js, Angular, Flutter and Dart](https://skills.syvixor.com/api/icons?i=typescript,react,nextjs,angular,flutter,dart&perline=6&radius=28)
+![TypeScript, JavaScript, React, Next.js, Angular, Vite, HTML, CSS, Sass, Tailwind CSS, Flutter and Dart](https://skills.syvixor.com/api/icons?i=typescript,javascript,react,nextjs,angular,vite,html,css,sass,tailwindcss,flutter,dart&perline=6&radius=28)
 
 **Backend, data & delivery**
 
-![PHP, Laravel, PostgreSQL, MySQL, Docker, Linux, Git and Figma](https://skills.syvixor.com/api/icons?i=php,laravel,postgresql,mysql,docker,linux,git,figma&perline=8&radius=28)
+![PHP, Laravel, Node.js, PostgreSQL, MySQL, SQLite, Redis, Docker, Linux, Git, GitHub Actions and Google Cloud](https://skills.syvixor.com/api/icons?i=php,laravel,nodejs,postgresql,mysql,sqlite,redis,docker,linux,git,githubactions,googlecloud&perline=6&radius=28)
 
 ## On my frequency
 
