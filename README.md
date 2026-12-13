@@ -1,45 +1,41 @@
-[![Code Strokes — Victor García, Software Engineer / Full-Stack Developer](./code-strokes-banner.png)](https://codestrokes.tech/)
+[![Code Strokes · Ideas en modo realidad. Victor García, Full-Stack Developer](./media/code-strokes-cover.webp)](https://codestrokes.tech/)
 
 <p align="center">
-  <a href="https://codestrokes.tech/">Portfolio</a> ·
-  <a href="https://codestrokes.tech/proyectos">Projects</a> ·
-  <a href="https://www.linkedin.com/in/victor-garc%C3%ADa-245150357/">LinkedIn</a> ·
-  <a href="https://codestrokes.tech/contacto">Contact</a>
+  <a href="https://codestrokes.tech/"><img src="https://img.shields.io/badge/PORTFOLIO-c7e85b?style=for-the-badge" alt="Open my portfolio"></a>
+  <a href="https://www.linkedin.com/in/victor-garc%C3%ADa-245150357/"><img src="https://img.shields.io/badge/LINKEDIN-263752?style=for-the-badge" alt="Find me on LinkedIn"></a>
+  <a href="https://codestrokes.tech/contacto"><img src="https://img.shields.io/badge/GET_IN_TOUCH-263752?style=for-the-badge" alt="Get in touch"></a>
 </p>
 
-# Ideas in motion
+I’m **Victor García**, a software engineer in Mexico. I build web and cross-platform applications, from the first screen to the logic and data behind it.
 
-I’m **Victor García**, a full-stack software engineer in Mexico and the developer behind **Code Strokes**. I build web and cross-platform software for businesses, from the first screen to the data and logic behind it.
-
-My partner is my biggest inspiration, and music is how I slow down and find new ideas. I like to approach code the way a guitarist approaches a riff. I try something, listen for what feels off, and keep working at it until it clicks.
+My partner inspires me, and music clears my head. I approach code the way a guitarist works out a riff. I try things out, listen for what feels off, and keep going until it clicks.
 
 ## Selected work
 
-- **[Monsync][monsync]** · A point-of-sale and inventory app for Mexican businesses. Shops can keep charging customers and printing receipts even when the connection drops.
-- **[JORIAL][jorial]** · A B2B catalog for industrial packaging. Buyers can compare products and request a quote without creating an account.
-- **[PARMEX][parmex]** · A prototype for filing and tracking confidential reports. It took second place at the 2026 Datatón Anticorrupción.
+<p align="center">
+  <a href="https://monsync.com.mx/"><img src="./media/monsync.webp" width="32%" alt="Monsync · Point of sale and inventory that can work offline"></a>
+  <a href="https://www.jorial.com.mx/"><img src="./media/jorial.webp" width="32%" alt="JORIAL · Industrial packaging catalog with online quote requests"></a>
+  <a href="https://codestrokes.tech/proyectos/parmex"><img src="./media/parmex.webp" width="32%" alt="PARMEX · Confidential reporting prototype, second place at the 2026 Datatón Anticorrupción"></a>
+</p>
 
-## Tech stack
+[Explore all projects ↗](https://codestrokes.tech/proyectos)
 
-- **Web** · TypeScript, JavaScript, React, Next.js, Angular, HTML, CSS, Sass
-- **Cross-platform** · Flutter, Dart
-- **Backend & data** · PHP, Laravel, REST APIs, PostgreSQL, MySQL
-- **Design & delivery** · Figma, Photoshop, Illustrator, Git, Docker, Linux
+## Tools I build with
+
+**Web & cross-platform**
+
+![TypeScript, React, Next.js, Angular, Flutter and Dart](https://skills.syvixor.com/api/icons?i=typescript,react,nextjs,angular,flutter,dart&perline=6&radius=28)
+
+**Backend, data & delivery**
+
+![PHP, Laravel, PostgreSQL, MySQL, Docker, Linux, Git and Figma](https://skills.syvixor.com/api/icons?i=php,laravel,postgresql,mysql,docker,linux,git,figma&perline=8&radius=28)
 
 ## On my frequency
 
-I built a little frequency tuner for Code Strokes. Match two waves to unlock what’s playing on Spotify and my five most recent tracks. You can also skip straight to the music.
+[![Open the Code Strokes Frequency Tuner to see what's playing and the five latest tracks on Spotify](./media/frequency-tuner.webp)](https://codestrokes.tech/#frequency-title)
 
-**[Open the Frequency Tuner →][tuner]**
+A little music app I built for the portfolio. Match the waves to see what’s playing and my five latest tracks, or skip straight to the music.
 
 ---
 
-**Find me elsewhere** · [Instagram][instagram] · [X][x] · [Facebook][facebook]
-
-[monsync]: https://monsync.com.mx/
-[jorial]: https://www.jorial.com.mx/
-[parmex]: https://codestrokes.tech/proyectos/parmex
-[tuner]: https://codestrokes.tech/#frequency-title
-[instagram]: https://instagram.com/quantumm.fluxx
-[x]: https://x.com/VictorGarciaQF
-[facebook]: https://facebook.com/VictorGarciaQF
+[Instagram](https://instagram.com/quantumm.fluxx) · [X](https://x.com/VictorGarciaQF) · [Facebook](https://facebook.com/VictorGarciaQF)
