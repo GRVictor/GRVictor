@@ -1,6 +1,4 @@
-<a href="https://codestrokes.tech/">
-  <img src="assets/code-strokes-banner.png" alt="Code Strokes — Victor García, Software Engineer / Full-Stack Developer" width="1440">
-</a>
+[![Code Strokes — Victor García, Software Engineer / Full-Stack Developer](./code-strokes-banner.png)](https://codestrokes.tech/)
 
 <p align="center">
   <a href="https://codestrokes.tech/">Portfolio</a> ·
