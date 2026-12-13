@@ -22,13 +22,20 @@ My partner inspires me, and music clears my head. I approach code the way a guit
 
 ## Tools I build with
 
-**Web & cross-platform**
-
-![TypeScript, JavaScript, React, Next.js, Angular, Vite, Tailwind CSS, Sass, Playwright, Flutter, Dart and Riverpod](https://skills.syvixor.com/api/icons?i=typescript,javascript,react,nextjs,angular,vite,tailwindcss,sass,playwright,flutter,dart,riverpod&perline=6&radius=28)
-
-**Backend, data & delivery**
-
-![PHP, Laravel, Node.js, PostgreSQL, MySQL, SQLite, Redis, Docker, Linux, Git, GitHub Actions and Google Cloud](https://skills.syvixor.com/api/icons?i=php,laravel,nodejs,postgresql,mysql,sqlite,redis,docker,linux,git,githubactions,googlecloud&perline=6&radius=28)
+<table>
+  <thead>
+    <tr>
+      <th scope="col" width="50%">Web &amp; cross-platform</th>
+      <th scope="col" width="50%">Backend, data &amp; delivery</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="https://skills.syvixor.com/api/icons?i=typescript,javascript,react,nextjs,angular,vite,tailwindcss,sass,playwright,flutter,dart,riverpod&amp;perline=6&amp;radius=28" alt="TypeScript, JavaScript, React, Next.js, Angular, Vite, Tailwind CSS, Sass, Playwright, Flutter, Dart and Riverpod"></td>
+      <td><img src="https://skills.syvixor.com/api/icons?i=php,laravel,nodejs,postgresql,mysql,sqlite,redis,docker,linux,git,githubactions,googlecloud&amp;perline=6&amp;radius=28" alt="PHP, Laravel, Node.js, PostgreSQL, MySQL, SQLite, Redis, Docker, Linux, Git, GitHub Actions and Google Cloud"></td>
+    </tr>
+  </tbody>
+</table>
 
 ## On my frequency
 
