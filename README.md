@@ -24,7 +24,7 @@ My partner inspires me, and music clears my head. I approach code the way a guit
 
 **Web & cross-platform**
 
-![TypeScript, JavaScript, React, Next.js, Angular, Vite, HTML, CSS, Sass, Tailwind CSS, Flutter and Dart](https://skills.syvixor.com/api/icons?i=typescript,javascript,react,nextjs,angular,vite,html,css,sass,tailwindcss,flutter,dart&perline=6&radius=28)
+![TypeScript, JavaScript, React, Next.js, Angular, Vite, Tailwind CSS, Sass, Playwright, Flutter, Dart and Riverpod](https://skills.syvixor.com/api/icons?i=typescript,javascript,react,nextjs,angular,vite,tailwindcss,sass,playwright,flutter,dart,riverpod&perline=6&radius=28)
 
 **Backend, data & delivery**
 
